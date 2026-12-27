@@ -168,7 +168,7 @@ FONT = {"A": "01110 10001 10001 11111 10001 10001 10001", "B": "11110 10001 1000
 
 
 def header():
-    grid, real = face()
+    grid, real = [], True
     sq = T["sq"]
     shades = [sq[0], sq[1], mix(sq[1], sq[2]), sq[2], mix(sq[2], sq[3]), sq[3], mix(sq[3], sq[4]), sq[4]]
     body = "".join(rect(50 + c * 9, 30 + r * 9, 8, 8, shades[v], 'rx="2"')
@@ -182,7 +182,7 @@ def header():
         x += len(rows[0]) + 1
     cols, rows = max(x - 1 + 4, 30), 11
     step = min(17, 770 / cols)
-    gx, gy, offx = 450 + (770 - cols * step) / 2, 75, (cols - x + 1) // 2
+    gx, gy, offx = (1280 - cols * step) / 2, 75, (cols - x + 1) // 2
     rnd = random.Random(CFG["name"])
     for c in range(cols):
         for r in range(rows):
@@ -196,8 +196,8 @@ def header():
                 body += rect(px, py, s, s, sq[3], f'rx="3" {anim("a", 1.3 + c * .04)}')
                 body += rect(px, py, s, s, sq[4], f'rx="3" opacity="0" style="animation:glow 4s {3.5 + c * .03:.2f}s infinite"')
     body += "<style>@keyframes out{to{opacity:0}}@keyframes glow{0%,20%,100%{opacity:0}10%{opacity:1}}</style>"
-    body += text(835, 315, CFG["role"], 28, T["text"], 'text-anchor="middle" font-weight="bold"')
-    body += text(835, 352, CFG["location"], 20, T["dim"], 'text-anchor="middle"')
+    body += text(640, 315, CFG["role"], 28, T["text"], 'text-anchor="middle" font-weight="bold"')
+    body += text(640, 352, CFG["location"], 20, T["dim"], 'text-anchor="middle"')
     card("header", 1280, 420, body)
 
 
