@@ -386,7 +386,7 @@ def readme():
     projs = [linked(picture(f"project-{i}", p["name"], "49%"), p.get("link"))
              for i, p in enumerate(CFG["projects"][:4])]
     btns = [linked(picture(f"link-{i}", l["name"], "20%"), l["url"]) for i, l in enumerate(CFG["links"][:4])]
-    parts = [picture("header", f'{CFG["name"]} - {CFG["role"]}'), picture("about", "git log"),
+    parts = [picture("header", f'{CFG["name"]} - {CFG["role"]}'),
              picture("stack", "Công nghệ: " + ", ".join(CFG["stack"])),
              '<p align="center">' + picture("stats", "Thống kê", "49%") + "\n"
              + picture("languages", "Ngôn ngữ", "49%") + "</p>",
@@ -405,7 +405,7 @@ def main():
     for mode in THEMES:
         T.clear()
         T.update(palette(mode), mode=mode)
-        header(); about(data["createdAt"]); stack()
+        header(); stack()
         stats(data, not real); languages(data, not real); streak(data, not real)
         projects(); links(); footer()
         for f in CARDS.glob("*.svg"):
