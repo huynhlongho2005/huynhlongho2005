@@ -1,11 +1,18 @@
-<img src="./cards/banner.svg" width="100%" alt="YealYoh - Sinh viên CNTT">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/header-dark.svg"><img src="./cards/header-light.svg" width="100%" alt="YealYoh - Sinh viên CNTT, thích tìm lỗi"></picture>
 
-<img src="./cards/stack.svg" width="100%" alt="Công nghệ">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/about-dark.svg"><img src="./cards/about-light.svg" width="100%" alt="git log"></picture>
 
-<img src="./cards/stats.svg" width="100%" alt="Thống kê GitHub">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stack-dark.svg"><img src="./cards/stack-light.svg" width="100%" alt="Công nghệ: HTML, CSS, JavaScript, Python"></picture>
 
-<img src="./cards/calendar.svg" width="100%" alt="Lịch đóng góp">
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/stats-dark.svg"><img src="./cards/stats-light.svg" width="49%" alt="Thống kê"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/languages-dark.svg"><img src="./cards/languages-light.svg" width="49%" alt="Ngôn ngữ"></picture></p>
 
-<img src="./cards/project-0.svg" width="100%" alt="Hệ thống quản lý học tập">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/streak-dark.svg"><img src="./cards/streak-light.svg" width="100%" alt="Chuỗi đóng góp"></picture>
 
-<img src="./cards/footer.svg" width="100%" alt="git push">
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/projects-dark.svg"><img src="./cards/projects-light.svg" width="100%" alt="Dự án"></picture>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/project-0-dark.svg"><img src="./cards/project-0-light.svg" width="49%" alt="Hệ thống quản lý học tập"></picture></p>
+
+<p align="center"><a href="https://github.com/huynhlongho2005"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/link-0-dark.svg"><img src="./cards/link-0-light.svg" width="20%" alt="GitHub"></picture></a></p>
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/footer-dark.svg"><img src="./cards/footer-light.svg" width="100%" alt="git push origin main"></picture>
