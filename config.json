@@ -1,0 +1,8 @@
+{
+  "name": "YealYoh",
+  "bio": "Sinh viên CNTT, thích tìm lỗi",
+  "stack": ["HTML", "CSS", "JavaScript", "Python"],
+  "projects": [
+    {"name": "Hệ thống quản lý học tập", "desc": "Learning Management System", "link": ""}
+  ]
+}
