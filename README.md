@@ -1,4 +1,4 @@
-<img src="./cards/banner.svg" width="100%" alt="YealYoh - Sinh viên CNTT, thích tìm lỗi">
+<img src="./cards/banner.svg" width="100%" alt="YealYoh - Sinh viên CNTT">
 
 <img src="./cards/stack.svg" width="100%" alt="Công nghệ">
 
